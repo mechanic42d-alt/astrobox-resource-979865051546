@@ -1,0 +1,55 @@
+{
+  "item": {
+    "id": "979865051546",
+    "restype": "watchface",
+    "name": "手势剧场",
+    "description": "四只手，把时间演给你看。《手势剧场》把报时、点触和换装做成一幕腕上小剧场。\n\n- **手势报时**　上方两只手显示小时，下方两只手显示分钟。\n- **点触互动**　点上方的手触发手势变化，点人物身上会有一只手伸向触点。\n- **五套造型**　点屏幕底部可轮换红绒晚宴、黑银夜行、琥珀复古、蓝紫街舞和墨绿花园。\n- **息屏显示**　深色背景上保留小时和分钟。\n\n适配小米手环 10、10 NFC、11、11 NFC，不包含 Pro 系列。请在 AstroBox 绑定下单所用的爱发电账号以解锁。\n\n### English\nGesture Theatre tells the time with four hands. Tap an upper hand to change its gesture, tap the character and a hand reaches toward your touch, or tap the bottom to cycle through five outfits. Always-on display keeps the time visible.",
+    "preview": [
+      "media/02-手势剧场-四手报时.jpg",
+      "media/03-手势剧场-点触互动.jpg",
+      "media/04-手势剧场-五套换装.jpg",
+      "media/05-手势剧场-息屏展示.jpg",
+      "media/06-手势剧场-玩法动图.webp"
+    ],
+    "icon": "media/手势剧场-红幕六手势-圆形图标.png",
+    "cover": "media/01-手势剧场-英文大标题-r2.jpg",
+    "author": [
+      {
+        "name": "914173667",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电商品页",
+      "url": "https://afdian.com/item/4bbe340ce99211f19fa65254001e7c00",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/手势剧场-v41-AstroBox.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/手势剧场-v41-AstroBox.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/手势剧场-v41-AstroBox.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/手势剧场-v41-AstroBox.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
